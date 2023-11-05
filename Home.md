@@ -1,7 +1,7 @@
 # Emotiary(Diary + Emotion)
 ## 서비스 소개
  일기를 작성하면 AI로 분석하여 감정 이모지를 추출해 기록하는 캘린더 프로젝트
-![image](https://github.com/a-honey/emotiary/assets/75254185/22df4cd3-ee12-408b-b127-0ea3545f0098)
+![image](https://github.com/a-honey/emotiary/assets/75254185/e5c13c75-f072-4330-abbd-b0fecac8bd1a)
 
 
 Emotiary를 통해 사용자들은 매일의 감정을 나타내는 이모지를 통해 한 달 간의 감정 변화를 직관적으로 파악할 수 있게 됩니다. 이 서비스는 긍정적인 피드백을 제공하여 사용자가 꾸준히 일기를 작성하고 일기를 통해 자신의 감정을 더 잘 이해할 수 있도록 돕습니다. 사용자들은 꾸준한 기록을 통해 자신의 감정 흐름을 파악하고, 서로 다른 사용자들과 일기를 공유하며 상호 작용할 수 있습니다. 이러한 경험은 감정 조절 및 긍정적 마음가짐을 유지하는 데 도움을 줄 수 있을 것으로 기대합니다.
@@ -29,10 +29,10 @@ Emotiary를 통해 사용자들은 매일의 감정을 나타내는 이모지를
 나의 하루가 어떠했는지 분석해주는 Emotiary를 통해 나의 하루, 한달은 어떠했는지에 대해 감정 이모지로 한눈에 볼 수 있다. 이로 인해 기록이 일이 아닌 게임과 같이 느껴져 기록집착인에서 진성기록인으로 진화할 수 있다.
 
 ## 프로젝트 구조
-![image](https://github.com/a-honey/emotiary/assets/75254185/86d40ab1-0c2b-4e46-b171-55e4fa8b8c5b)
+![image](https://github.com/a-honey/emotiary/assets/75254185/eb625b08-9d8c-4311-a7e2-52db5a85d34c)
 
 ## 페이지 구조
-![image](https://github.com/a-honey/emotiary/assets/75254185/c8900559-9f6d-4a96-a9db-3b1d501892c5)
+![image](https://github.com/a-honey/emotiary/assets/75254185/49362157-a959-4b56-a1be-7341e3433baa)
 
 인트로 페이지
 
@@ -100,10 +100,10 @@ Emotiary를 통해 사용자들은 매일의 감정을 나타내는 이모지를
     - 구글 소셜 로그인
 
 ## ERD
-![image](https://github.com/a-honey/emotiary/assets/75254185/bd8e0628-e22f-46ba-b329-73084ccb54ce)
+![image](https://github.com/a-honey/emotiary/assets/75254185/210b1828-5e15-4549-91c8-06e6f56b2d02)
 
 ## Swagger
-![image](https://github.com/a-honey/emotiary/assets/75254185/dc9b0ad9-342f-4e59-81b5-d7b7b2dbf9e1)
-![image](https://github.com/a-honey/emotiary/assets/75254185/16b1503b-bf5f-4e75-bd52-a24464f3d052)
-![image](https://github.com/a-honey/emotiary/assets/75254185/3bfa1036-740b-48e5-8b90-6fdb0cd65080)
-![image](https://github.com/a-honey/emotiary/assets/75254185/0f41f9cd-872a-43c9-9488-134dc62e3280)
+![image](https://github.com/a-honey/emotiary/assets/75254185/b8ff1c4e-1bae-4e8d-8a3c-e3103b9ea5d8)
+![image](https://github.com/a-honey/emotiary/assets/75254185/d9fc2b9c-966b-4e36-a08a-668bc5bfca77)
+![image](https://github.com/a-honey/emotiary/assets/75254185/3ed655b2-f193-413b-8950-64a40ddf3fe6)
+![image](https://github.com/a-honey/emotiary/assets/75254185/6d9cc64e-d3fc-47b6-ad1e-ebed57b46f88)
