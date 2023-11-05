@@ -98,6 +98,8 @@ Emotiary를 통해 사용자들은 매일의 감정을 나타내는 이모지를
     - 다이어리 설정 기간동안 미작성 시 메일 알림 서비스
 3. `SNS 계정`
     - 구글 소셜 로그인
+## 와이어프레임
+![image](https://github.com/a-honey/emotiary/assets/75254185/274f6858-8234-4f47-8508-a21599a7c374)
 
 ## ERD
 ![image](https://github.com/a-honey/emotiary/assets/75254185/210b1828-5e15-4549-91c8-06e6f56b2d02)
